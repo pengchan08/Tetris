@@ -526,7 +526,7 @@ PrefabInstance:
     - target: {fileID: 3320172709779364238, guid: 88bfb9db2b5e692439d24a9c469a31b9,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3320172709843223448, guid: 88bfb9db2b5e692439d24a9c469a31b9,
         type: 3}
@@ -1315,7 +1315,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Item Clear
+  m_Text: Line Clear
 --- !u!222 &1666199045
 CanvasRenderer:
   m_ObjectHideFlags: 0
