@@ -136,6 +136,11 @@ public class Board : MonoBehaviour
         {
             speedText.text = $"{activePiece.stepDelay:F2}";
         }
+
+        if (scoreText != null)
+        {
+            scoreText.text = $"{score}";
+        }
     }
 
     private void PlaySound(AudioClip clip)
